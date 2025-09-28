@@ -1,0 +1,35 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/action_search"
+        android:title="Search"
+        android:icon="@drawable/search"
+        app:showAsAction="always|collapseActionView"
+        app:actionViewClass="androidx.appcompat.widget.SearchView" />
+
+    <item
+        android:id="@+id/action_zoom_in"
+        android:title="放大"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_zoom_out"
+        android:title="縮小"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/action_3d_menu"
+        android:title="3D立體圖"
+        app:showAsAction="never">
+        <menu>
+                <item
+                    android:id="@+id/action_enable_3d_map"
+                    android:title="開啟" />
+                <item
+                    android:id="@+id/action_disable_3d_map"
+                    android:title="關閉" />
+        </menu>
+    </item>
+    <item
+        android:id="@+id/action_back_to_main"
+        android:title="返回主頁面"
+        app:showAsAction="never" />
+</menu>

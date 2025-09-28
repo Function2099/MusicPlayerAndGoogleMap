@@ -1,0 +1,25 @@
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- 搜索框 -->
+    <EditText
+        android:id="@+id/search_music"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="輸入音樂(未輸入默認全顯示)"
+        android:padding="16dp"
+        android:background="@android:drawable/editbox_background"
+        android:inputType="text" />
+
+    <!-- 搜索按鈕 -->
+    <Button
+        android:id="@+id/search_confirm_button"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="搜索"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>
